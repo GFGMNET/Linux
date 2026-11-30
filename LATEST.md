@@ -5,11 +5,11 @@
 | Branch | `main` |
 | Commit | `cf18059` |
 | Started by | schedule |
-| Time (UTC) | 2026-11-23 16:09 |
+| Time (UTC) | 2026-11-30 17:06 |
 | Prepare Arch Linux | success |
 | Check profiles | success |
 | Check scripts | success |
-| Full log | https://github.com/GFGMNET/Linux/actions/runs/45212721483 |
+| Full log | https://github.com/GFGMNET/Linux/actions/runs/46468921220 |
 
 ## Profile check
 
